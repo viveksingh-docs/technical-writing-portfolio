@@ -20,6 +20,13 @@ All projects below are fictional, independent learning examples.
 | [Acme Cloud: release notes for permission inspection](acme-cloud-release-notes.md) | Administrators, integrators | User impact, availability, validation, and change communication. |
 | [Salesforce: roll out case-triage access](salesforce-case-triage-access.md) | Salesforce administrators | Least-privilege permission set groups, a pilot rollout, validation, and rollback. |
 
+## Career practice labs
+
+- [Documentation engineering and information architecture](documentation-engineering-lab.md): taxonomy, metadata schema, lifecycle and access design, executable catalog validation, and an inactive CI workflow example.
+- [Salesforce business analysis](salesforce-ba-lab.md): stakeholder discovery, process mapping, requirements, Flow blueprint, role access, UAT traceability and a runnable synthetic classification model.
+
+These AI-assisted practice projects are intended for reproduction and independent validation. They do not represent completed production implementations.
+
 ## Developer documentation assets
 
 - [OpenAPI 3.1 contract](api/openapi.json)
@@ -29,6 +36,9 @@ All projects below are fictional, independent learning examples.
 
 - [HTTP contract tests](scripts/test_mock_api.py) — run `python3 scripts/test_mock_api.py` locally.
 - [Machine-readable topic index](docs-index.json) — identifies audience, content type, version, and scope.
+
+- [Catalog validation](scripts/check_knowledge_catalog.py) — install jsonschema and run the script locally.
+- [Salesforce BA model checks](scripts/check_salesforce_uat.py) — run the script locally; actual Salesforce UAT is not run.
 
 ## About this work
 

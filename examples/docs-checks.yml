@@ -1,0 +1,20 @@
+# Example only: review and copy to .github/workflows/docs-checks.yml to enable.
+name: Documentation checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install jsonschema
+      - run: python scripts/check_knowledge_catalog.py
+      - run: python scripts/validate_samples.py
+      - run: python scripts/test_mock_api.py
+      - run: python scripts/check_salesforce_uat.py

@@ -1,0 +1,189 @@
+{
+  "scenario": "Fictional service case triage",
+  "requirements": [
+    "BA-01",
+    "BA-02",
+    "BA-03",
+    "BA-04",
+    "BA-05",
+    "BA-06"
+  ],
+  "tests": [
+    {
+      "id": "UAT-01",
+      "requirements": [
+        "BA-01",
+        "BA-03"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Technical",
+        "severity": "Normal"
+      },
+      "expected": {
+        "routing_band": "Technical",
+        "priority": "Medium",
+        "intake_complete": true
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-02",
+      "requirements": [
+        "BA-01",
+        "BA-02"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Billing",
+        "severity": "Critical"
+      },
+      "expected": {
+        "routing_band": "Urgent",
+        "priority": "High",
+        "intake_complete": true
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-03",
+      "requirements": [
+        "BA-01",
+        "BA-03"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Billing",
+        "severity": "High"
+      },
+      "expected": {
+        "routing_band": "Billing",
+        "priority": "High",
+        "intake_complete": true
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-04",
+      "requirements": [
+        "BA-01",
+        "BA-03"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Other",
+        "severity": "Normal"
+      },
+      "expected": {
+        "routing_band": "General",
+        "priority": "Medium",
+        "intake_complete": true
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-05",
+      "requirements": [
+        "BA-01",
+        "BA-03"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Unknown",
+        "severity": "Normal"
+      },
+      "expected": {
+        "routing_band": "General",
+        "priority": "Medium",
+        "intake_complete": false
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-06",
+      "requirements": [
+        "BA-01",
+        "BA-03"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Technical",
+        "severity": "Unknown"
+      },
+      "expected": {
+        "routing_band": "General",
+        "priority": "Medium",
+        "intake_complete": false
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-07",
+      "requirements": [
+        "BA-01",
+        "BA-02"
+      ],
+      "kind": "model",
+      "inputs": {
+        "category": "Unknown",
+        "severity": "Critical"
+      },
+      "expected": {
+        "routing_band": "Urgent",
+        "priority": "High",
+        "intake_complete": false
+      },
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-08",
+      "requirements": [
+        "BA-04"
+      ],
+      "kind": "manual",
+      "action": "Create four cases through the approved intake channel, with the active assignment rules invoked.",
+      "expected": "Urgent, Technical, Billing, and General bands assign to matching queues.",
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-09",
+      "requirements": [
+        "BA-04"
+      ],
+      "kind": "manual",
+      "action": "Edit the intake category of an existing assigned case without invoking a reassignment process.",
+      "expected": "Routing classification changes; current owner remains unchanged.",
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-10",
+      "requirements": [
+        "BA-05"
+      ],
+      "kind": "manual",
+      "action": "Log in as an agent with approved permission set and queue membership. View an assigned case and attempt to change Routing Band.",
+      "expected": "Intake fields writable; Routing Band read-only.",
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-11",
+      "requirements": [
+        "BA-05"
+      ],
+      "kind": "manual",
+      "action": "Log in as an agent with no access to a separate team case and attempt to open it.",
+      "expected": "Access denied; no record content visible.",
+      "org_status": "not-run"
+    },
+    {
+      "id": "UAT-12",
+      "requirements": [
+        "BA-06"
+      ],
+      "kind": "manual",
+      "action": "Open the report as authorized supervisor and filter incomplete intake.",
+      "expected": "Counts match accessible synthetic cases; urgent band and incomplete intake can be identified.",
+      "org_status": "not-run"
+    }
+  ]
+}
