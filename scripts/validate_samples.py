@@ -34,10 +34,24 @@ examples = [json.loads(x) for x in re.findall(r"```json\n(.*?)\n```", doc, flags
 assert examples == [success, forbidden]
 for filename in ["README.md", "acme-cloud-permissions-api.md", "acme-cloud-release-notes.md",
                  "salesforce-case-triage-access.md", "acme-cloud-access-denied-troubleshooting.md",
-                 "acme-cloud-user-role-permission-matrix.md"]:
+                 "acme-cloud-user-role-permission-matrix.md", "case-studies.md",
+                 "api-quickstart.md", "documentation-architecture.md"]:
     text = (ROOT / filename).read_text(encoding="utf-8")
     for link in re.findall(r"\]\(([^)]+)\)", text):
         if "://" in link or link.startswith("#"):
             continue
         assert (ROOT / link.split("#")[0]).is_file(), (filename, link)
-print("Passed: example responses, status codes, Support Agent access, and relative Markdown links.")
+index = load("docs-index.json")
+paths = [topic["path"] for topic in index["topics"]]
+assert len(paths) == len(set(paths))
+for topic in index["topics"]:
+    assert all(topic.get(field) for field in ("path", "type", "audience", "version", "scope"))
+    assert (ROOT / topic["path"]).is_file()
+assert set(paths) == {p.name for p in ROOT.glob("*.md") if p.name not in {"README.md", "index.md"}}
+home = (ROOT / "index.md").read_text(encoding="utf-8")
+for target in re.findall(r"\{\{ '/([^']+)' \| relative_url \}\}", home):
+    target_path = ROOT / target
+    if target.endswith(".html"):
+        target_path = target_path.with_suffix(".md")
+    assert target_path.is_file(), target
+print("Passed: example responses, status codes, Support Agent access, document metadata, and relative links.")
