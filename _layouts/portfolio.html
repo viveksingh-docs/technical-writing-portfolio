@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% unless page.page_class == 'home' %} | Vivek Kumar Singh{% endunless %}</title>
+  <meta name="description" content="{{ page.description | default: 'Technical writing portfolio of Vivek Kumar Singh' | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}">
+</head>
+<body class="{{ page.page_class | default: 'sample' }}">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header"><nav class="shell nav" aria-label="Portfolio navigation"><a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">VS</span><span>Vivek Singh <small>Technical writing</small></span></a><div class="nav-links"><a href="{{ '/' | relative_url }}#samples">Samples</a><a href="https://github.com/viveksingh-docs/technical-writing-portfolio">GitHub ↗</a></div></nav></header>
+  <main id="content" class="shell">
+    {% unless page.page_class == 'home' %}<a class="back" href="{{ '/' | relative_url }}#samples">← All writing samples</a><article class="document">{% endunless %}
+    {{ content }}
+    {% unless page.page_class == 'home' %}</article>{% endunless %}
+  </main>
+  <footer class="shell footer"><span>Vivek Kumar Singh · Technical writing portfolio</span><a href="https://github.com/viveksingh-docs/technical-writing-portfolio">Source files on GitHub ↗</a></footer>
+</body>
+</html>

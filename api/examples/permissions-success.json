@@ -1,0 +1,36 @@
+{
+  "user_id": "usr_1042",
+  "role": "Support Agent",
+  "permissions": [
+    {
+      "module": "customer_accounts",
+      "level": "view",
+      "scope": "configured"
+    },
+    {
+      "module": "billing_invoicing",
+      "level": "none",
+      "scope": "none"
+    },
+    {
+      "module": "support_tickets",
+      "level": "edit",
+      "scope": "assigned"
+    },
+    {
+      "module": "reports_analytics",
+      "level": "view",
+      "scope": "own"
+    },
+    {
+      "module": "admin_console",
+      "level": "none",
+      "scope": "none"
+    },
+    {
+      "module": "api_integration_access",
+      "level": "none",
+      "scope": "none"
+    }
+  ]
+}

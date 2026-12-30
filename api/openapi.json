@@ -1,0 +1,296 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Acme Cloud Permissions API",
+    "version": "1.3.0",
+    "description": "Fictional portfolio contract. Not a live service."
+  },
+  "servers": [
+    {
+      "url": "https://api.acme-cloud.example",
+      "description": "Illustrative only"
+    }
+  ],
+  "paths": {
+    "/v1/users/{user_id}/permissions": {
+      "get": {
+        "operationId": "getUserPermissions",
+        "summary": "Inspect a user's module permissions",
+        "description": "Requires IT Administrator authorization and fictional permissions:read scope. Returns the target user's role and access, not the caller's. Read-only.",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "description": "Acme Cloud user ID",
+            "schema": {
+              "type": "string",
+              "pattern": "^usr_[0-9]+$"
+            },
+            "example": "usr_1042"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "User permissions",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PermissionsResponse"
+                },
+                "example": {
+                  "user_id": "usr_1042",
+                  "role": "Support Agent",
+                  "permissions": [
+                    {
+                      "module": "customer_accounts",
+                      "level": "view",
+                      "scope": "configured"
+                    },
+                    {
+                      "module": "billing_invoicing",
+                      "level": "none",
+                      "scope": "none"
+                    },
+                    {
+                      "module": "support_tickets",
+                      "level": "edit",
+                      "scope": "assigned"
+                    },
+                    {
+                      "module": "reports_analytics",
+                      "level": "view",
+                      "scope": "own"
+                    },
+                    {
+                      "module": "admin_console",
+                      "level": "none",
+                      "scope": "none"
+                    },
+                    {
+                      "module": "api_integration_access",
+                      "level": "none",
+                      "scope": "none"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid user ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": {
+                    "code": "invalid_user_id",
+                    "message": "The user ID format is invalid.",
+                    "request_id": "req_01740"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid authentication",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": {
+                    "code": "unauthenticated",
+                    "message": "A valid access token is required.",
+                    "request_id": "req_01741"
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Missing authorization",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": {
+                    "code": "forbidden",
+                    "message": "Your account is not authorized to inspect user permissions.",
+                    "request_id": "req_01742"
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "User not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": {
+                    "code": "user_not_found",
+                    "message": "The requested user does not exist.",
+                    "request_id": "req_01743"
+                  }
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Request quota exceeded",
+            "headers": {
+              "Retry-After": {
+                "description": "Number of seconds to wait before retrying",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "example": 60
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": {
+                    "code": "rate_limited",
+                    "message": "Request quota exceeded.",
+                    "request_id": "req_01744"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "OAuth access token",
+        "description": "The service validates token and permissions:read scope. This example does not define a real authorization server."
+      }
+    },
+    "schemas": {
+      "Permission": {
+        "type": "object",
+        "required": [
+          "module",
+          "level",
+          "scope"
+        ],
+        "properties": {
+          "module": {
+            "type": "string",
+            "enum": [
+              "customer_accounts",
+              "billing_invoicing",
+              "support_tickets",
+              "reports_analytics",
+              "admin_console",
+              "api_integration_access"
+            ]
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "none",
+              "view",
+              "edit",
+              "admin"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "none",
+              "own",
+              "team",
+              "assigned",
+              "all",
+              "configured"
+            ]
+          }
+        }
+      },
+      "PermissionsResponse": {
+        "type": "object",
+        "required": [
+          "user_id",
+          "role",
+          "permissions"
+        ],
+        "properties": {
+          "user_id": {
+            "type": "string",
+            "pattern": "^usr_[0-9]+$"
+          },
+          "role": {
+            "type": "string"
+          },
+          "permissions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Permission"
+            },
+            "minItems": 6,
+            "maxItems": 6
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "request_id"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "invalid_user_id",
+                  "unauthenticated",
+                  "forbidden",
+                  "user_not_found",
+                  "rate_limited"
+                ]
+              },
+              "message": {
+                "type": "string"
+              },
+              "request_id": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

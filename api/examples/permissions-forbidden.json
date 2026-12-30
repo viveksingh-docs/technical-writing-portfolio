@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "forbidden",
+    "message": "Your account is not authorized to inspect user permissions.",
+    "request_id": "req_01742"
+  }
+}
