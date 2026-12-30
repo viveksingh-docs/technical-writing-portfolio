@@ -1,4 +1,8 @@
-# User Role & Permission Matrix — Acme Cloud Platform
+---
+layout: portfolio
+title: "Acme Cloud: role and permission matrix"
+---
+# User role and permission matrix
 
 *Sample documentation — portfolio piece. Company, product, and data below are fictional; created to demonstrate documentation approach and structure only.*
 
@@ -50,6 +54,11 @@ This matrix covers the following Acme Cloud modules:
 1. **Onboarding automation.** When HR creates a new hire record, the automation workflow reads the new hire's job title, matches it to a role in this matrix, and provisions the corresponding access automatically. Manual provisioning is now the exception, reserved for roles not yet mapped here.
 2. **Access audits.** IT Administration reviews this matrix quarterly against actual system permissions to confirm no drift has occurred.
 3. **New role requests.** When a new job title is created, the requesting manager and IT Administration add a row to this matrix before any account is provisioned — access is never granted ad hoc.
+
+## Related documentation
+
+- [Troubleshoot access denied](acme-cloud-access-denied-troubleshooting.md)
+- [Inspect user permissions via API](acme-cloud-permissions-api.md)
 
 ## Change History
 
