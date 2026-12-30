@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "scope_note": "Professional experience descriptions are separate from fictional AI-assisted portfolio demonstrations. Neither contains employer source material.",
+  "topics": [
+    {"path": "case-studies.md", "type": "experience-summary", "audience": "Hiring managers", "version": "2026-12", "scope": "Generalized professional responsibilities"},
+    {"path": "api-quickstart.md", "type": "tutorial", "audience": "Integration developers and technical writers", "version": "1.0", "scope": "Fictional Acme Cloud local mock"},
+    {"path": "acme-cloud-permissions-api.md", "type": "reference", "audience": "IAM administrators and developers", "version": "1.0", "scope": "Fictional Acme Cloud API"},
+    {"path": "acme-cloud-user-role-permission-matrix.md", "type": "reference", "audience": "IT administrators and onboarding teams", "version": "1.0", "scope": "Fictional Acme Cloud"},
+    {"path": "acme-cloud-access-denied-troubleshooting.md", "type": "task", "audience": "End users and support teams", "version": "1.0", "scope": "Fictional Acme Cloud"},
+    {"path": "acme-cloud-release-notes.md", "type": "release-note", "audience": "Administrators and integration developers", "version": "1.3", "scope": "Fictional Acme Cloud product release"},
+    {"path": "salesforce-case-triage-access.md", "type": "task", "audience": "Salesforce administrators", "version": "1.0", "scope": "Illustrative sandbox design; not a deployed solution"},
+    {"path": "documentation-architecture.md", "type": "decision-record", "audience": "Documentation leads", "version": "1.0", "scope": "Fictional enterprise content architecture"}
+  ]
+}

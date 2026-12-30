@@ -4,7 +4,7 @@ title: "Acme Cloud: inspect user permissions via API"
 ---
 # Inspect a user's permissions via API
 
-> **Portfolio demonstration:** Acme Cloud is a fictional SaaS product. This is a proposed API contract, not a callable production service. All identifiers and example responses are synthetic.
+> **Portfolio demonstration:** Acme Cloud is a fictional SaaS product. This is a fictional API contract with a runnable local mock, not a production service. All identifiers and example responses are synthetic.
 
 ## Overview
 
@@ -28,7 +28,7 @@ Tokens must be managed securely. Never commit a token or use an actual employee 
 GET /v1/users/{user_id}/permissions
 ```
 
-Base URL: `https://api.acme-cloud.example` (illustrative only).
+Base URL: `https://api.acme-cloud.example` (illustrative only). To make a real local request using synthetic data, follow the [API quickstart](api-quickstart.md).
 
 | Parameter | In | Type | Required | Description |
 | --- | --- | --- | --- | --- |
@@ -110,4 +110,4 @@ Example `403 Forbidden` response:
 - [Forbidden example](api/examples/permissions-forbidden.json)
 - [Release notes](acme-cloud-release-notes.md)
 
-The contract and fixtures in this repository are consistent with this reference. No real endpoint is contacted by the sample validation script.
+The contract and fixtures in this repository are consistent with this reference. No remote endpoint is contacted by the sample validation script. The [HTTP test suite](scripts/test_mock_api.py) checks the local mock separately.
