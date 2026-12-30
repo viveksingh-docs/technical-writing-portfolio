@@ -1,0 +1,87 @@
+{
+  "catalog_version": "1.0",
+  "topics": [
+    {
+      "id": "doc-001",
+      "path": "api-quickstart.md",
+      "category": "get-started",
+      "type": "tutorial",
+      "audiences": [
+        "developer",
+        "documentation-lead"
+      ],
+      "product_version": "1.0",
+      "lifecycle": "current",
+      "access": "public",
+      "owner": "documentation"
+    },
+    {
+      "id": "doc-002",
+      "path": "acme-cloud-permissions-api.md",
+      "category": "integrate",
+      "type": "reference",
+      "audiences": [
+        "developer",
+        "administrator"
+      ],
+      "product_version": "1.0",
+      "lifecycle": "current",
+      "access": "public",
+      "owner": "engineering"
+    },
+    {
+      "id": "doc-003",
+      "path": "acme-cloud-user-role-permission-matrix.md",
+      "category": "administer",
+      "type": "reference",
+      "audiences": [
+        "administrator"
+      ],
+      "product_version": "1.0",
+      "lifecycle": "current",
+      "access": "public",
+      "owner": "security"
+    },
+    {
+      "id": "doc-004",
+      "path": "acme-cloud-access-denied-troubleshooting.md",
+      "category": "troubleshoot",
+      "type": "troubleshooting",
+      "audiences": [
+        "end-user",
+        "support"
+      ],
+      "product_version": "1.0",
+      "lifecycle": "current",
+      "access": "public",
+      "owner": "service-operations"
+    },
+    {
+      "id": "doc-005",
+      "path": "acme-cloud-release-notes.md",
+      "category": "release-updates",
+      "type": "release-note",
+      "audiences": [
+        "administrator",
+        "developer"
+      ],
+      "product_version": "1.3",
+      "lifecycle": "current",
+      "access": "public",
+      "owner": "documentation"
+    },
+    {
+      "id": "doc-006",
+      "path": "salesforce-case-triage-access.md",
+      "category": "administer",
+      "type": "task",
+      "audiences": [
+        "administrator"
+      ],
+      "product_version": "1.0",
+      "lifecycle": "current",
+      "access": "public",
+      "owner": "documentation"
+    }
+  ]
+}

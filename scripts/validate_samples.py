@@ -35,7 +35,8 @@ assert examples == [success, forbidden]
 for filename in ["README.md", "acme-cloud-permissions-api.md", "acme-cloud-release-notes.md",
                  "salesforce-case-triage-access.md", "acme-cloud-access-denied-troubleshooting.md",
                  "acme-cloud-user-role-permission-matrix.md", "case-studies.md",
-                 "api-quickstart.md", "documentation-architecture.md"]:
+                 "api-quickstart.md", "documentation-architecture.md",
+                 "documentation-engineering-lab.md", "salesforce-ba-lab.md"]:
     text = (ROOT / filename).read_text(encoding="utf-8")
     for link in re.findall(r"\]\(([^)]+)\)", text):
         if "://" in link or link.startswith("#"):
