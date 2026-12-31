@@ -71,6 +71,13 @@
       "audience": "Salesforce business analysts and administrators",
       "version": "1.0",
       "scope": "AI-assisted synthetic BA blueprint; org UAT not run"
+    },
+    {
+      "path": "ai-safety-research-communication.md",
+      "type": "practice-lab",
+      "audience": "Research communicators and technical writers",
+      "version": "1.0",
+      "scope": "AI-assisted independent reading exercise based on arXiv:2405.06624v3; no original research claimed"
     }
   ]
 }

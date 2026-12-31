@@ -25,6 +25,8 @@ All projects below are fictional, independent learning examples.
 - [Documentation engineering and information architecture](documentation-engineering-lab.md): taxonomy, metadata schema, lifecycle and access design, executable catalog validation, and an inactive CI workflow example.
 - [Salesforce business analysis](salesforce-ba-lab.md): stakeholder discovery, process mapping, requirements, Flow blueprint, role access, UAT traceability and a runnable synthetic classification model.
 
+- [AI safety research communication](ai-safety-research-communication.md): an AI-assisted reading exercise based on a public research preprint, with audience-specific explanations, claim-to-evidence traceability and independent writing practice.
+
 These AI-assisted practice projects are intended for reproduction and independent validation. They do not represent completed production implementations.
 
 ## Developer documentation assets
