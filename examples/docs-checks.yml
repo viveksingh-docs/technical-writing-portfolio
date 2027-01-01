@@ -18,3 +18,4 @@ jobs:
       - run: python scripts/validate_samples.py
       - run: python scripts/test_mock_api.py
       - run: python scripts/check_salesforce_uat.py
+      - run: python scripts/check_iam_lifecycle.py
