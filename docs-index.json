@@ -92,6 +92,13 @@
       "audience": "Technical writers and documentation leads",
       "version": "2027-01",
       "scope": "Research-informed AI-assisted career perspective and proposed learning roadmap"
+    },
+    {
+      "path": "iam-lifecycle-governance.md",
+      "type": "case-study",
+      "audience": "IAM administrators, technical writers, security reviewers and integration developers",
+      "version": "1.0",
+      "scope": "Original fictional Acme lifecycle governance pilot with synthetic decision scenarios and RADIUS tabletop guidance; no production implementation"
     }
   ]
 }
