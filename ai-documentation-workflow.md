@@ -5,7 +5,7 @@ description: "A reproducible, fictional API documentation exercise using structu
 ---
 # AI-assisted documentation workflow: verify before publishing
 
-**Independent AI-assisted practice lab.** This uses the fictional Acme Cloud Permissions API from this portfolio. It is not an employer system, a deployed AI pipeline, or proof that the portfolio owner ran professional AI automation. The test candidate deliberately contains seeded errors; it is not an observed benchmark of a particular model.
+**Independent AI-assisted practice lab.** I’m interested in how AI can improve documentation without compromising its accuracy. This lab uses the fictional Acme Cloud Permissions API to explore a source-grounded drafting and review workflow. The supplied draft contains deliberately seeded errors for reproducible testing, rather than measuring the accuracy of a particular AI model.
 
 **Audience:** API technical writers, documentation engineers, and knowledge management specialists.
 
@@ -93,4 +93,4 @@ A real pipeline could run the validator on proposed changes, along with existing
 | Manual | Not measured | Not measured | Not measured | Pending |
 | AI-assisted + review | Not measured | Not measured | Not measured | Pending |
 
-Keep any personal experiment notes separate from the prebuilt AI-assisted material. This is the practical companion to the [technical writing evolution essay](technical-writing-ai-evolution.md).
+Record your own experiment results alongside these AI-assisted practice materials. This is the practical companion to the [technical writing evolution essay](technical-writing-ai-evolution.md).
