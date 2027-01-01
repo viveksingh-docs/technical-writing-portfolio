@@ -37,7 +37,8 @@ for filename in ["README.md", "acme-cloud-permissions-api.md", "acme-cloud-relea
                  "acme-cloud-user-role-permission-matrix.md", "case-studies.md",
                  "api-quickstart.md", "documentation-architecture.md",
                  "documentation-engineering-lab.md", "salesforce-ba-lab.md",
-                 "ai-safety-research-communication.md"]:
+                 "ai-safety-research-communication.md", "ai-documentation-workflow.md",
+                 "technical-writing-ai-evolution.md"]:
     text = (ROOT / filename).read_text(encoding="utf-8")
     for link in re.findall(r"\]\(([^)]+)\)", text):
         if "://" in link or link.startswith("#"):
