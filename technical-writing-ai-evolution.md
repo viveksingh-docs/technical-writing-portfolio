@@ -7,11 +7,11 @@ description: "A research-informed perspective on the changing job, practical AI 
 
 **Perspective and learning notes. Updated 1 January 2027.**
 
-> This AI-assisted portfolio essay is a researched exploration of a changing profession. Its recommendations are proposed approaches, not claims that the portfolio owner has deployed these systems. Professional experience and independent practice are kept separate.
+> My research-informed perspective, developed with AI assistance, explores how technical writing is changing, practical approaches worth testing, and a roadmap for building new skills.
 
 A technical writer's task has never been just finding the right words. A developer must know how to make a successful request; an administrator must understand which permissions to grant and which not to grant. If a guide is beautiful but gives the wrong permission or presents an outdated endpoint, it has failed its reader. Generative AI can accelerate the writing process, but it does not remove that responsibility.
 
-This portfolio examines the transition through SaaS documentation, Salesforce administration, identity and access management (IAM), APIs, and structured publications. These disciplines have an important shared principle: information has to remain technically accurate, traceable, and maintainable as systems change.
+My focus is on SaaS documentation, Salesforce administration, identity and access management (IAM), APIs, and structured publications, so these are the areas I explore here. These disciplines have an important shared principle: information has to remain technically accurate, traceable, and maintainable as systems change.
 
 ## How the work is changing
 
