@@ -27,6 +27,9 @@ All projects below are fictional, independent learning examples.
 
 - [AI safety research communication](ai-safety-research-communication.md): an AI-assisted reading exercise based on a public research preprint, with audience-specific explanations, claim-to-evidence traceability and independent writing practice.
 
+- [AI-assisted documentation workflow](ai-documentation-workflow.md): source-backed prompt design, intentionally incorrect structured draft, Python validation against OpenAPI, reviewed sample, and human publication gate.
+- [Technical writing in the AI era](technical-writing-ai-evolution.md): researched perspective on role evolution, AI's impact, quality and quantity metrics, skills and growth plan.
+
 These AI-assisted practice projects are intended for reproduction and independent validation. They do not represent completed production implementations.
 
 ## Developer documentation assets
@@ -41,6 +44,8 @@ These AI-assisted practice projects are intended for reproduction and independen
 
 - [Catalog validation](scripts/check_knowledge_catalog.py) — install jsonschema and run the script locally.
 - [Salesforce BA model checks](scripts/check_salesforce_uat.py) — run the script locally; actual Salesforce UAT is not run.
+
+- [AI draft fact checker](scripts/check_ai_documentation.py) — run `python3 scripts/check_ai_documentation.py`; compare with the deliberately flawed fixture documented in the workflow lab.
 
 ## About this work
 

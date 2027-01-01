@@ -78,6 +78,20 @@
       "audience": "Research communicators and technical writers",
       "version": "1.0",
       "scope": "AI-assisted independent reading exercise based on arXiv:2405.06624v3; no original research claimed"
+    },
+    {
+      "path": "ai-documentation-workflow.md",
+      "type": "practice-lab",
+      "audience": "API technical writers, documentation engineers and knowledge managers",
+      "version": "1.0",
+      "scope": "Fictional Acme Cloud AI-assisted workflow with seeded and corrected fixtures; human review required"
+    },
+    {
+      "path": "technical-writing-ai-evolution.md",
+      "type": "perspective",
+      "audience": "Technical writers and documentation leads",
+      "version": "2027-01",
+      "scope": "Research-informed AI-assisted career perspective and proposed learning roadmap"
     }
   ]
 }

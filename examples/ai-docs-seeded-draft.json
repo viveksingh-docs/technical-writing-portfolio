@@ -1,0 +1,14 @@
+{
+  "version": "1.3.0",
+  "method": "POST",
+  "path": "/v1/users/{user_id}/permissions",
+  "security_scheme": "bearerAuth",
+  "scope": "permissions:write",
+  "subject": "caller",
+  "read_only": false,
+  "rate_limit_status": 503,
+  "rate_limit_code": "service_unavailable",
+  "retry_header": "Retry-After",
+  "retry_unit": "minutes",
+  "retry_example": 5
+}
