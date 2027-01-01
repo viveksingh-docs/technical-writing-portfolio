@@ -30,7 +30,7 @@ All projects below are fictional, independent learning examples.
 - [AI-assisted documentation workflow](ai-documentation-workflow.md): source-backed prompt design, intentionally incorrect structured draft, Python validation against OpenAPI, reviewed sample, and human publication gate.
 - [Technical writing in the AI era](technical-writing-ai-evolution.md): researched perspective on role evolution, AI's impact, quality and quantity metrics, skills and growth plan.
 
-These AI-assisted practice projects are intended for reproduction and independent validation. They do not represent completed production implementations.
+These AI-assisted practice projects use illustrative scenarios and are designed for hands-on learning, reproduction, and independent validation.
 
 ## Developer documentation assets
 
@@ -49,7 +49,7 @@ These AI-assisted practice projects are intended for reproduction and independen
 
 ## About this work
 
-The Acme Cloud product and its data are fictional. The Salesforce example is a standalone sandbox design scenario, not a record of a production implementation. The demonstration content, mock and tests were prepared with AI assistance and are intended for review and learning; they do not contain employer source material or customer data.
+The Acme Cloud product and its data are fictional, and the Salesforce example is a standalone sandbox design. The AI-assisted demonstrations, mock and tests are provided for review and learning, using synthetic examples without employer source material or customer data.
 
 The writing approach emphasizes task-based content, consistent terminology, explicit assumptions, and verification.
 
