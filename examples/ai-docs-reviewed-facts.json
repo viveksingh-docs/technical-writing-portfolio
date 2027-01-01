@@ -1,0 +1,14 @@
+{
+  "version": "1.3.0",
+  "method": "GET",
+  "path": "/v1/users/{user_id}/permissions",
+  "security_scheme": "bearerAuth",
+  "scope": "permissions:read",
+  "subject": "target user",
+  "read_only": true,
+  "rate_limit_status": 429,
+  "rate_limit_code": "rate_limited",
+  "retry_header": "Retry-After",
+  "retry_unit": "seconds",
+  "retry_example": 60
+}
