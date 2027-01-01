@@ -5,7 +5,7 @@ description: "A research-informed perspective on the changing job, practical AI 
 ---
 # Technical writing in the AI era: from drafting to knowledge ownership
 
-**Perspective and learning notes | 1 January 2027**
+**Perspective and learning notes. Updated 1 January 2027.**
 
 > This AI-assisted portfolio essay is a researched exploration of a changing profession. Its recommendations are proposed approaches, not claims that the portfolio owner has deployed these systems. Professional experience and independent practice are kept separate.
 
@@ -79,7 +79,7 @@ NIST's 2024 [Generative AI Profile (AI 600-1)](https://nvlpubs.nist.gov/nistpubs
 
 ## Signals from real roles
 
-Two recent employer descriptions illustrate what this blend looks like in practice. Pigment's [Technical Content Engineer](https://jobs.lever.co/pigment/94474b0b-a64a-4816-adb4-73037fcd8b97) combines editorial quality, structured knowledge for readers and agents, content maintenance, and evaluation. Glean's [Content Systems Engineer, Technical Documentation](https://job-boards.greenhouse.io/gleanwork/jobs/4739466005) adds programming, tested automation, and documentation health metrics to connector documentation. Unisys's [Knowledge Management – AI & Content Strategy Engineer](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Bangalore-KA-India/Knowledge-Management---AI---Content-Strategy-Engineer_REQ576724) emphasizes authoritative content, access governance, metadata, and lifecycle controls. These employer listings were examined in January 2027; they may expire, and they are examples, not proof that the entire occupation is shifting at the same pace.
+Three recent employer descriptions illustrate what this blend looks like in practice. Pigment's [Technical Content Engineer](https://jobs.lever.co/pigment/94474b0b-a64a-4816-adb4-73037fcd8b97) combines editorial quality, structured knowledge for readers and agents, content maintenance, and evaluation. Glean's [Content Systems Engineer, Technical Documentation](https://job-boards.greenhouse.io/gleanwork/jobs/4739466005) adds programming, tested automation, and documentation health metrics to connector documentation. Unisys's [Knowledge Management – AI & Content Strategy Engineer](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Bangalore-KA-India/Knowledge-Management---AI---Content-Strategy-Engineer_REQ576724) emphasizes authoritative content, access governance, metadata, and lifecycle controls. These employer listings were examined in January 2027; they may expire, and they are examples, not proof that the entire occupation is shifting at the same pace.
 
 ## A realistic growth plan
 
