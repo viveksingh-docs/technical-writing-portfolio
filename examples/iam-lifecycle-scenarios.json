@@ -1,0 +1,361 @@
+{
+  "policy": {
+    "version": "1.0",
+    "scenario": "Fictional access lifecycle pilot",
+    "evaluated_on": "2027-01-01",
+    "role_grants": {
+      "support-agent": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "billing-specialist": [
+        "accounts:read",
+        "billing:edit",
+        "tickets:read",
+        "reports:read"
+      ]
+    },
+    "temporary_exception": {
+      "eligible_role": "support-agent",
+      "grant": "reports:read:team",
+      "approval": "security-review",
+      "expires_exclusive": true
+    }
+  },
+  "cases": [
+    {
+      "id": "J01",
+      "event": "joiner",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "support-agent"
+      ],
+      "existing_grants": [],
+      "exception": null,
+      "expected": {
+        "status": "apply-plan",
+        "desired_grants": [
+          "accounts:read",
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "add": [
+          "accounts:read",
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "approved-role"
+      }
+    },
+    {
+      "id": "J02",
+      "event": "joiner",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": false,
+      "roles": [
+        "support-agent"
+      ],
+      "existing_grants": [],
+      "exception": null,
+      "expected": {
+        "status": "hold-access",
+        "desired_grants": [],
+        "add": [],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "approval-missing"
+      }
+    },
+    {
+      "id": "J03",
+      "event": "joiner",
+      "source_verified": true,
+      "effective_on": "2027-01-02",
+      "approved": true,
+      "roles": [
+        "support-agent"
+      ],
+      "existing_grants": [],
+      "exception": null,
+      "expected": {
+        "status": "defer",
+        "desired_grants": null,
+        "add": [],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "not-effective"
+      }
+    },
+    {
+      "id": "M01",
+      "event": "mover",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "billing-specialist"
+      ],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "exception": null,
+      "expected": {
+        "status": "apply-plan",
+        "desired_grants": [
+          "accounts:read",
+          "billing:edit",
+          "reports:read",
+          "tickets:read"
+        ],
+        "add": [
+          "billing:edit",
+          "reports:read",
+          "tickets:read"
+        ],
+        "remove": [
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "session_review_required": true,
+        "reason": "approved-role"
+      }
+    },
+    {
+      "id": "M02",
+      "event": "mover",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": false,
+      "roles": [
+        "billing-specialist"
+      ],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "exception": null,
+      "expected": {
+        "status": "hold-access",
+        "desired_grants": [],
+        "add": [],
+        "remove": [
+          "accounts:read",
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "session_review_required": true,
+        "reason": "approval-missing"
+      }
+    },
+    {
+      "id": "M03",
+      "event": "mover",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "support-agent",
+        "billing-specialist"
+      ],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "exception": null,
+      "expected": {
+        "status": "hold-access",
+        "desired_grants": [],
+        "add": [],
+        "remove": [
+          "accounts:read",
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "session_review_required": true,
+        "reason": "role-unmapped-or-conflicting"
+      }
+    },
+    {
+      "id": "L01",
+      "event": "leaver",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": false,
+      "roles": [],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own",
+        "reports:read:team"
+      ],
+      "exception": null,
+      "expected": {
+        "status": "disable",
+        "desired_grants": [],
+        "add": [],
+        "remove": [
+          "accounts:read",
+          "reports:read:own",
+          "reports:read:team",
+          "tickets:edit:assigned"
+        ],
+        "session_review_required": true,
+        "reason": "verified-departure"
+      }
+    },
+    {
+      "id": "L02",
+      "event": "leaver",
+      "source_verified": false,
+      "effective_on": "2027-01-01",
+      "approved": false,
+      "roles": [],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "exception": null,
+      "expected": {
+        "status": "verify-source",
+        "desired_grants": null,
+        "add": [],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "unverified-event"
+      }
+    },
+    {
+      "id": "E01",
+      "event": "review",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "support-agent"
+      ],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own",
+        "reports:read:team"
+      ],
+      "exception": {
+        "grant": "reports:read:team",
+        "approval": "security-review",
+        "expires_on": "2027-01-01"
+      },
+      "expected": {
+        "status": "apply-plan",
+        "desired_grants": [
+          "accounts:read",
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "add": [],
+        "remove": [
+          "reports:read:team"
+        ],
+        "session_review_required": true,
+        "reason": "exception-not-eligible"
+      }
+    },
+    {
+      "id": "E02",
+      "event": "review",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "support-agent"
+      ],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "exception": {
+        "grant": "reports:read:team",
+        "approval": "security-review",
+        "expires_on": "2027-01-02"
+      },
+      "expected": {
+        "status": "apply-plan",
+        "desired_grants": [
+          "accounts:read",
+          "reports:read:own",
+          "reports:read:team",
+          "tickets:edit:assigned"
+        ],
+        "add": [
+          "reports:read:team"
+        ],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "approved-exception"
+      }
+    },
+    {
+      "id": "E03",
+      "event": "review",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "support-agent"
+      ],
+      "existing_grants": [
+        "accounts:read",
+        "tickets:edit:assigned",
+        "reports:read:own"
+      ],
+      "exception": {
+        "grant": "admin:full",
+        "approval": "security-review",
+        "expires_on": "2027-01-03"
+      },
+      "expected": {
+        "status": "apply-plan",
+        "desired_grants": [
+          "accounts:read",
+          "reports:read:own",
+          "tickets:edit:assigned"
+        ],
+        "add": [],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "exception-not-eligible"
+      }
+    },
+    {
+      "id": "U01",
+      "event": "joiner",
+      "source_verified": true,
+      "effective_on": "2027-01-01",
+      "approved": true,
+      "roles": [
+        "unmapped-role"
+      ],
+      "existing_grants": [],
+      "exception": null,
+      "expected": {
+        "status": "hold-access",
+        "desired_grants": [],
+        "add": [],
+        "remove": [],
+        "session_review_required": false,
+        "reason": "role-unmapped-or-conflicting"
+      }
+    }
+  ]
+}

@@ -30,6 +30,8 @@ All projects below are fictional, independent learning examples.
 - [AI-assisted documentation workflow](ai-documentation-workflow.md): source-backed prompt design, intentionally incorrect structured draft, Python validation against OpenAPI, reviewed sample, and human publication gate.
 - [Technical writing in the AI era](technical-writing-ai-evolution.md): researched perspective on role evolution, AI's impact, quality and quantity metrics, skills and growth plan.
 
+- [IAM lifecycle governance case study](iam-lifecycle-governance.md): joiner, mover and leaver decisions, least privilege, administrator procedure, RADIUS triage, original UX copy, read-only API evidence, and a runnable synthetic policy model.
+
 These AI-assisted practice projects use illustrative scenarios and are designed for hands-on learning, reproduction, and independent validation.
 
 ## Developer documentation assets
@@ -46,6 +48,8 @@ These AI-assisted practice projects use illustrative scenarios and are designed 
 - [Salesforce BA model checks](scripts/check_salesforce_uat.py) — run the script locally; actual Salesforce UAT is not run.
 
 - [AI draft fact checker](scripts/check_ai_documentation.py) — run `python3 scripts/check_ai_documentation.py`; compare with the deliberately flawed fixture documented in the workflow lab.
+
+- [IAM lifecycle decision checker](scripts/check_iam_lifecycle.py) — run `python3 scripts/check_iam_lifecycle.py` to exercise 12 synthetic decisions without accessing any account or network service.
 
 ## About this work
 
