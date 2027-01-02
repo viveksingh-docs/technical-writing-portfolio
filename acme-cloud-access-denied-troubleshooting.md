@@ -24,7 +24,7 @@ If the issue continues, find your situation below.
 
 | Cause | How to Confirm | Fix |
 |---|---|---|
-| Your role does not include this module | Check your role in the [permission matrix](acme-cloud-user-role-permission-matrix.md) | Ask your manager to submit an Access Change Request (see below) |
+| Your role does not include this module | Check your role in the [permission matrix](acme-cloud-user-role-permission-matrix.md) | Submit an access request using the steps below. Your manager approves it. |
 | You changed job titles recently | Check your profile in the HR system | Access updates automatically within 24 hours of an HR title change; contact IT if it has been longer |
 | The record belongs to another team | Ask the record owner or your manager | Request record-level access through your manager, not IT |
 | Your account was suspended after inactivity | Check for a suspension notice email | Contact IT Administration to reactivate your account |
